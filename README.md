@@ -52,9 +52,14 @@ The solution was a partition behind the damage. `disk-test` then wrote and read 
 - Do not send commands with short time limits to such a disk. A USB reset during a slow sector blocks it until you pull the plug.
 - A place can be good for reading and bad for writing. Test both.
 
-## Credits
+## Other open source programs
 
-The method of `exfat-mark` and the idea of `disk-test` come from [flakyflash](https://github.com/whitslack/flakyflash) and [F3](https://github.com/AltraMayor/f3).
+| Program | What it does | Used here |
+|---|---|---|
+| [OpenSuperClone](https://github.com/ISpillMyDrink/OpenSuperClone) | copies damaged disks, talks to the WD firmware | repaired the firmware fault of our disk |
+| [flakyflash](https://github.com/whitslack/flakyflash) | finds and marks bad blocks in FAT and exFAT | the method of `exfat-mark` |
+| [F3](https://github.com/AltraMayor/f3) | tests the real size of flash drives | the idea of `disk-test` |
+| [BadSectorPartitioner](https://github.com/DIMMSrus/BadSectorPartitioner) | makes partitions around bad areas, with a window | an alternative, we did not run it |
 
 ## License
 
